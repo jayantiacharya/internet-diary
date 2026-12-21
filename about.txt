@@ -1,0 +1,14 @@
+Pick 5 websites you actually use:
+1. ekantipur.com
+2. sdoc.gov.np
+3. weber.instructure.com
+4. www.weber.edu
+5. kgsoapindustrywebsite.netlify.app
+
+
+Output of whoami and date.
+Jayanti% whoami
+jayanti
+Jayanti% date
+Mon Dec 21 06:13:46 UTC 2026
+
