@@ -1,0 +1,44 @@
+HTTP/2 404 
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest",
+  "status": "404"
+}
+
+
+I got status code 404 it means the requested user could not be found.
+
+
+1. Running as it is 
+
+HTTP/2 200
+{
+  "authenticated": true,
+  "user": "jayantiacharya",
+  "authorized": true
+}
+
+I got 200 which means the server verified my credentials and confirmed that i can access this endpoint.
+
+
+2. with wrong password
+
+HTTP/2 401
+{
+  "authenticated": false,
+  "user": "jayantiacharya",
+  "authorized": false
+}
+
+I got 401, it means server could not verify my identity.Due to which, the log in was not successful as the password was wrong but if i enter correct details i will get the access. Unlike 403, forbidden would mean that even if i am successfully logged in, i dont have access to that particular service.
+
+
+3.without the -u part 
+HTTP/2 401
+{
+  "authenticated": false,
+  "user": "",
+  "authorized": false
+}
+
+I got 401 but this time the user is empty. Authentication failed because the user field is empty which means no credentials were sent with the request.
