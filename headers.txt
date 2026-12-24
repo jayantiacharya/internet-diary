@@ -1,0 +1,92 @@
+ekantipur.com
+HTTP/2 200 
+date: Mon, 21 Dec 2026 06:43:31 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+cache-control: public, must-revalidate, proxy-revalidate
+last-modified: Mon, 21 Dec 2026 12:28:31 +0545 GMT
+expires: Mon, 21 Dec 2026 06:44:31 GMT
+x-webnode: webnode3-181
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3APQBNX6ZRkPJdgVR4e0KVkG7T8hgzruz93fB3r3qWQIGwSkOgH8Rk4jOPyUCeLnwAmgpnVaYM9aL%2BbgGiEea57cCnu1AOpwvMDOY1IJOUFPDjR6GHLVWiW4UufL0CEmzb"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6d4e9baff260c3f-KTM
+alt-svc: h3=":443"; ma=86400
+
+sdoc.gov.np
+HTTP/2 200 
+alt-svc: h3=":443"; ma=2592000
+cache-control: no-cache, private
+content-security-policy: frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'
+content-type: text/html; charset=utf-8
+date: Mon, 21 Dec 2026 06:49:58 GMT
+referrer-policy: strict-origin-when-cross-origin
+server: nginx
+set-cookie: XSRF-TOKEN=eyJpdiI6ImtLaHZpTm0yMHU2Z21kalJ4OWlNRmc9PSIsInZhbHVlIjoiUEczL1hWd0VKMTNMQWFBRmQ0MVBzSTFQQkRFUldNS3ZGbXVLSmI1a215dWVzeUk5aUp4M2dTYXpiTExRMzJDL0FHZWR4MndBS3NIY1NMdU1JS1ZMUDgrTWJoR3VxY2twOHlhbUNkNDhpdHMvWlIzVXZ1cUdXV3hqeGxlRUt4SVQiLCJtYWMiOiI1MjA0ZTFlMDU0ODllMDA4Y2ViNTZiZDQwNmRkNjYyMGE0MzViYWYxNzM3YWNjMzNiZGI3YzRiZjE0NzQ4YTE5IiwidGFnIjoiIn0%3D; expires=Wed, 23 Dec 2026 18:49:58 GMT; Max-Age=216000; path=/; secure; samesite=lax
+set-cookie: sdoc-session=eyJpdiI6ImpVNk1mR3EzZmEyK1VxSFU0ZVN5OXc9PSIsInZhbHVlIjoiTnJBYXM5WnpMOHBzSWNtVWdCUTU1alJMaFNnRTlXWjB0bDVUejdkUG1hdktHbjNVZmF2UFA4cHJFb2YzMXBhLzc2aHdNa0ROR1VhV2prUy8vZnhaZ2Z3MDZxd1dNSFZ5SzQxVmxzdVdrM1Q0d1BYTmREVjJMcmVQSzE0WUpqT3IiLCJtYWMiOiI1MjMyYTkzYmE2YmM3MWYwNzNhMTMyNzM1M2YwMWMxOWYwZWE4ZGE4YjA1MjU3ZTkwY2ZhNTE0MDc5NWJiODdmIiwidGFnIjoiIn0%3D; expires=Wed, 23 Dec 2026 18:49:58 GMT; Max-Age=216000; path=/; secure; httponly; samesite=lax
+vary: X-Inertia
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+
+weber.instructure.com
+HTTP/2 302 
+content-type: text/html; charset=utf-8
+location: https://weber.instructure.com/login
+date: Mon, 21 Dec 2026 06:53:38 GMT
+p3p: CP="None, see http://www.instructure.com/privacy-policy"
+server: Apache
+x-session-id: 88181e073599b7aa5ee433c3a216102f
+x-request-context-id: b17ff79a-ddb2-4802-8273-f12b75aef513
+x-rate-limit-remaining: 700.0
+x-canvas-meta: q=5741;cfid=HOGGZaoaBdM9FHv-qqZ3DGGKcC1wdRGd_8HrhOjMbzvWWcBqYFluDg==;tid=Root=1-6b28ccf2-7e1a9a9a4d17f6f032b5c046;o=users;n=user_dashboard;st=dc356d6c545d4293b50e70caf63fbd39-b3b76b8bc4504371-0;a=18;g=757a49184cfd05524e44c366e4f1abf5442ab49a;s=14;c=cluster14;z=us-east-1b;b=3073564;m=3073564;u=0.01;y=0.00;d=0.00;rlr=700.0;
+x-request-cost: 0.007895000000644359
+cache-control: no-cache
+strict-transport-security: max-age=63072000
+referrer-policy: no-referrer-when-downgrade
+x-permitted-cross-domain-policies: none
+x-xss-protection: 1; mode=block
+x-download-options: noopen
+x-runtime: 0.017349
+x-content-type-options: nosniff
+set-cookie: _csrf_token=K%2BwyfawDdhOoBfknYQz3Cc%2FUGIzyxpDg9Wvv5Jhg%2BcpFw2MS3mkBJ%2BtkzU8TX9x9qZFf%2FYe00ri8O52gqgS6pw%3D%3D; path=/; secure
+set-cookie: log_session_id=88181e073599b7aa5ee433c3a216102f; path=/; secure; httponly
+set-cookie: canvas_session=g2hNKCQug4WFWSWtDnb0FQ.UpOp890U_JgplwNtvVQy6_LK83jqkf7aZFxnfbBGhVhQh1ptIAadI333U70dA_WvjVegO371hrTy4z1v4oXHk7WOoBtEJNh7b0erUyaiVTGfkd2LL-qgckNr3nwLLMB8F6kVDx8a8rxmNcArQLjeig.mR9JbrCGZp3cMfXrGEj0hy6uxro.ayjM8g; path=/; secure; httponly; samesite=none
+x-request-processor: 06d744b56970aa47a
+x-a11y-ally: Dana Danger Grey
+status: 302 Found
+vary: Accept-Encoding
+x-cache: Miss from cloudfront
+via: 1.1 8c01bb988e27b4929e8704da99750b3e.cloudfront.net (CloudFront)
+x-amz-cf-pop: DEL51-P3
+x-amz-cf-id: HOGGZaoaBdM9FHv-qqZ3DGGKcC1wdRGd_8HrhOjMbzvWWcBqYFluDg==
+
+
+weber.edu
+HTTP/1.1 200 OK
+Cache-Control: private
+Content-Length: 62919
+Content-Type: text/html; charset=utf-8
+Server: Microsoft-IIS/10.0
+X-AspNet-Version: 4.0.30319
+X-Powered-By: ASP.NET
+Access-Control-Allow-Origin: *
+access-control-allow-headers: content-type
+Date: Mon, 21 Dec 2026 06:57:25 GMT
+Strict-Transport-Security: max-age=31536000
+
+
+
+kgsoapindustrywebsite.netlify.app
+HTTP/2 200 
+accept-ranges: bytes
+age: 0
+cache-control: public,max-age=0,must-revalidate
+cache-status: "Netlify Edge"; fwd=miss; fwd-status=200; stored
+content-type: text/html; charset=UTF-8
+date: Mon, 21 Dec 2026 06:58:56 GMT
+etag: "5df2a5603efb72f1e06d6f259cc1e2f7-ssl"
+server: Netlify
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: Accept-Encoding
+x-nf-request-id: 01MABPAV2Y4DSNAFWKW43DN2Z7
+

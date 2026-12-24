@@ -1,0 +1,49 @@
+  1. Take one IP address from each site and look it up:
+
+    curl https://ipinfo.io/THE-IP-ADDRESS
+
+    Write the country, city and company for each. Was any of them a surprise?
+
+    1. ekantipur.com 
+    Country:US
+    City: San Francisco    
+    Company:AS13335 Cloudflare, Inc. 
+    One surprising thing was that a Nepali news website, eKantipur, showed an IP address registered to Cloudflare in San Francisco, USA. I learned that websites do not necessarily host their services in the same country where they operate. They can use global services like Cloudflare to improve speed, security, and availability.     
+
+
+    2. sdoc.gov.np                                                    
+    Country:NP
+    City:Kathmandu  
+    Company:AS45353 NITC: IT Agency of Government of Nepal
+    An interesting fact was that the website's IP address is associated with Nepal's own government IT agency, NITC, rather than an international hosting company. This suggests that the website's infrastructure is connected to Nepal's government IT network
+
+    3. weber.instructure.com
+    Country: IN 
+    City: Delhi
+    Company: AS16509 Amazon.com, Inc.
+    Although Weber is an American educational institution, its website's IP address points to Delhi, India. This is interesting because the website's content is being delivered through a server in a different country, showing how educational platforms use international servers to serve students around the world
+
+    4. weber.edu
+    Country: United States (US)
+    City: Ogden
+    Company: Utah Education Network (AS210)
+    An interesting fact was that the IP address is associated with Utah Education Network, an education-focused network. This shows that educational institutions can use specialized networks to support their online services.
+
+    5. kgsoapindustrywebsite.netlify.app
+    Country: Singapore (SG)
+    City: Singapore
+    Company: Amazon.com, Inc. (AS16509)
+    The hostname contains ap-southeast-1, which is Amazon Web Services' region code for Singapore. This identifies the AWS region where the server is located.
+                                
+
+  2. If a Nepali site of yours is answering from another country, find out
+     what a CDN is. Tell me in 2 or 3 lines if that explains it.
+    
+    A CDN (Content Delivery Network) is a group of servers distributed across different locations around the world. It delivers website content from a server closer to the visitor, making websites faster and more reliable.
+
+    Yes, this explains why eKantipur, a Nepali website, shows an IP address associated with Cloudflare in San Francisco, USA. Cloudflare uses a global network of servers to deliver website content efficiently.
+
+  3. Look at the server header of your sites. Pick one name you've never
+     heard of, find out what it is, and write 2 lines.
+    I have never heard about BIG-IP. Weber.edu uses it.
+     BIG-IP is a technology developed by F5 that manages website traffic and helps distribute requests between servers. It also improves website speed, security, and reliability.

@@ -1,0 +1,19 @@
+# JavaScript Learning Notes
+
+### 3 things that confused me
+
+1. I was confused about the difference between a variable and an array. I learned that a variable can store one value, while an array can store multiple values.
+
+2. I was confused about how a loop works. I learned that a loop repeats code for every item in an array.
+
+3. I was confused about how a function returns an answer. I learned that `return` sends a result back when a function is called.
+
+### One real error and how I got past it
+
+Error:
+`fatal: The current branch feature/internet-diary has no upstream branch.`
+
+How I got past it:
+I learned that my Git branch did not have an upstream branch configured. I fixed it by using:
+
+`git push --set-upstream origin feature/internet-diary`
