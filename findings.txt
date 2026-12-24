@@ -83,3 +83,4 @@ The hardest thing in Week 1 was understanding HTTP response headers and what the
 It finally started making sense when I compared the response headers from different websites and learned what each one meant. For example, I understood how Set-Cookie helps by maintaining user sessions, how Content-Type tells the browser what kind of content it is receiving, and how Accept-Ranges allows partial file downloads.
 
 I discovered that websites use different hosting providers.
+I learned that websites can use servers from different countries.
